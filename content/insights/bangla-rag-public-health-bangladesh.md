@@ -135,6 +135,7 @@ DOI: 10.5281/zenodo.17445739
 
 ## Related Insights
 
+- [Proshno: Ask in Bangla, Get Answers You Can Check](/insights/proshno-bangla-question-answering/)
 - [Building Digital Health Infrastructure in Bangladesh: Standards, Architecture, and Digital Public Goods](/insights/digital-health-architecture-bangladesh/)
 - [Health Data Quality: Beyond Systems, Toward Ownership](/insights/health-data-quality-ownership/)
 - [Ensuring Data Quality in Interoperable Health Systems: Validation and ICD-11 Postcoordination in Practice](/insights/health-data-validation-icd11-postcoordination/)
