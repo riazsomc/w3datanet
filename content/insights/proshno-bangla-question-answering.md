@@ -1,6 +1,6 @@
 ---
 title: "Proshno: Ask in Bangla, Get Answers You Can Check"
-date: 2026-12-17T00:00:00Z
+date: 2026-12-17T00:00:00+06:00
 description: "A free, independent site where anyone, especially children and teenagers, can ask questions in Bangla and get answers drawn only from Bangla Wikipedia, with the source shown beside every answer."
 tags: [
   "Bangla",
